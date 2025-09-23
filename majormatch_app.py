@@ -2,9 +2,7 @@ import streamlit as st
 import pandas as pd
 from sklearn.tree import DecisionTreeClassifier
 
-# --------------------------
-# 1. Sample Training Data
-# --------------------------
+# Sample Training Data
 data = {
     'Math': [85, 70, 90, 60, 95, 65, 75, 88, 55, 92],
     'Programming': [88, 65, 95, 55, 97, 60, 72, 85, 58, 93],
@@ -24,9 +22,8 @@ y = df['Major']
 model = DecisionTreeClassifier(random_state=42)
 model.fit(X, y)
 
-# --------------------------
-# 2. Streamlit UI
-# --------------------------
+# Streamlit UI
+
 st.title("🎓 MajorMatch: AI Major Predictor")
 st.write("An AI-based system to help students choose between **Information Technology (IT)** and **Computer Science (CS)**.")
 
